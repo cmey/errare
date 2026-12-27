@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Copied from the original Java projects by scripts/prepare-assets.mjs
+public/assets/
