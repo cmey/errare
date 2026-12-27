@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Errare</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main id="menu">
+      <h1>Errare</h1>
+      <p>A Java role-playing game from 2006 to 2012, playable in the browser.</p>
+      <div class="choices">
+        <button data-demo="1">
+          <strong>Demo 1</strong>
+          <span>Random islands with a hundred monsters. Play with the mouse.</span>
+        </button>
+        <button data-demo="2">
+          <strong>Demo 2</strong>
+          <span>The errare2 village by the water. Walk with the keyboard.</span>
+        </button>
+      </div>
+    </main>
+    <div id="loading" hidden><p role="status">Loading</p></div>
+    <div id="game" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
