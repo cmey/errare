@@ -19,6 +19,8 @@ npm run build    # static site in dist/
 The models, sounds and textures are not copied into this folder: `scripts/prepare-assets.mjs` takes them
 from the `errare2` jars and from `snapshots/` into `public/assets`. `dev` and `build` run it for you.
 
+Every change merged to `master` is tested, built and published to GitHub Pages by `.github/workflows/web.yml`.
+
 Address parameters: `?demo=1` or `?demo=2` skips the menu, `seed=7` fixes the random map of demo 1, and
 `webgl` uses WebGL 2 even where WebGPU is available.
 
